@@ -54,11 +54,11 @@ We compared three classifiers on the same stratified split:
 
 | Metric (on same test customers)      | XGBoost | Logistic Reg. | Random Forest |
 | :----------------------------------- | ------: | ------------: | ------------: |
-| Leavers caught (recall)              |     78% |           53% |           45% |
+| Leavers caught (recall)              |   85.3% |           53% |           45% |
 | Ranks risk correctly (avg precision) |    0.63 |          0.60 |          0.57 |
 | Overall score (ROC-AUC)              |    0.83 |          0.82 |          0.81 |
 
-XGBoost catches far more leavers than the other two models about 78% of churners, versus 53% for Logistic Regression and 45% for Random Forest. It also surpassing them on ranking quality (0.63 average precision) and overall separability (0.83 ROC-AUC). We picked XGBoost because in this use case, missing a leaver costs a lost customer, so a model that catches more of them is worth more than one that's marginally more precise.
+XGBoost catches far more leavers than the other two models about 85.3% of churners, versus 53% for Logistic Regression and 45% for Random Forest. It also surpassing them on ranking quality (0.63 average precision) and overall separability (0.83 ROC-AUC). We picked XGBoost because in this use case, missing a leaver costs a lost customer, so a model that catches more of them is worth more than one that's marginally more precise.
 
 ## Impact & Bias
 
